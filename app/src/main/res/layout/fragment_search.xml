@@ -1,0 +1,37 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="16dp" android:background="#FAFAFA">
+
+    <EditText
+        android:id="@+id/etQuery"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Поиск" />
+
+    <Button
+        android:id="@+id/btnSearch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ПОИСК В СЕТИ" />
+
+    <TextView
+        android:id="@+id/tvApiResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:textSize="18sp" />
+
+    <Button
+        android:id="@+id/btnSaveToRoom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="СОХРАНИТЬ В БД"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/btnToRoom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ПЕРЕЙТИ В ИЗБРАННОЕ"
+        android:layout_marginTop="50dp" />
+</LinearLayout>
